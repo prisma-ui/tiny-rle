@@ -1,0 +1,1 @@
+f=require('fs'),r=f.globSync('/input/*')[0],f.writeFileSync(r.replace(/in/g,'out'),(f.readFileSync(r)+'').replace(/\d+\n|(\w)\1*/g,(m,c)=>c?m.length+c:''))
